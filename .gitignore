@@ -1,0 +1,17 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+dist/
+build/
+*.log
+dataset/
+backend/uploads/
+backend/results/
+*.h5
+*.pt
+model/
+backend/model/

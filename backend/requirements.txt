@@ -1,0 +1,16 @@
+Flask
+Flask-Cors
+numpy
+opencv-python-headless
+pymongo
+torch
+torchvision
+ultralytics
+tensorflow
+scikit-learn
+matplotlib
+pandas
+seaborn
+tqdm
+pillow
+h5py
